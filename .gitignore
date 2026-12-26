@@ -1,0 +1,11 @@
+# Downloaded files and runtime state
+downloads/
+
+# Local environment / OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.part
+.idea/
+.vscode/
